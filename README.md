@@ -223,4 +223,4 @@ Mỗi năm học một kho riêng: `Hoc_lieu_2026-2027`, `Hoc_lieu_2027-2028`, �
 
 - Tên file: `KHBD_<MÔN><Khối>_<Bài>_T<Tiết>.docx`, bản hoà nhập thêm `_HoaNhap`. Không có file gộp nhiều bài.
 - KHBD chỉ để giáo viên tham khảo, sử dụng trong nhà trường; khi dùng lại vui lòng ghi nguồn.
-- Cập nhật tự động: 09/12/2026 (script `kho_hoc_lieu.py`).
+- Cập nhật tự động: 14/12/2026 (script `kho_hoc_lieu.py`).
