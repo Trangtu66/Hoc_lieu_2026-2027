@@ -78,7 +78,7 @@ Mỗi năm học một kho riêng: `Hoc_lieu_2026-2027`, `Hoc_lieu_2027-2028`, �
 | 50 | Bài tập cuối chuyên đề 2 | [Word](toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuyenDe2_T17.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_BaiTapCuoiChuyenDe2_T17.docx)) | [Word](toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuyenDe2_T17_HoaNhap.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_BaiTapCuoiChuyenDe2_T17_HoaNhap.docx)) | [PNG](toan/lop10/SoDoTuDuy/SoDoTuDuy_TOAN10_BaiTapCuoiChuyenDe2_T17.png) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/SoDoTuDuy/SoDoTuDuy_TOAN10_BaiTapCuoiChuyenDe2_T17.png)) |
 | 51 | KiemTraChuyenDe2 T18 HoaNhap | [Word](toan/lop10/KHBD/KHBD_TOAN10_KiemTraChuyenDe2_T18.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/KHBD/KHBD_TOAN10_KiemTraChuyenDe2_T18.docx)) | [Word](toan/lop10/HoaNhap/KHBD_TOAN10_KiemTraChuyenDe2_T18_HoaNhap.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop10/HoaNhap/KHBD_TOAN10_KiemTraChuyenDe2_T18_HoaNhap.docx)) | – |
 
-### Toán 11 – 64 bài
+### Toán 11 – 65 bài
 
 | # | Bài học | KHBD | Bản hoà nhập | Sơ đồ tư duy |
 |---|---|---|---|---|
@@ -146,6 +146,7 @@ Mỗi năm học một kho riêng: `Hoc_lieu_2026-2027`, `Hoc_lieu_2027-2028`, �
 | 62 | Bài tập cuối chuyên đề 2 | [Word](toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe2_T24.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe2_T24.docx)) | – | [PNG](toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuyenDe2_T24.png) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuyenDe2_T24.png)) |
 | 63 | Chuyên đề – Bài 11. Hình chiếu vuông góc và hình chiếu trục đo | [Word](toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai11_HinhChieu_T27-30.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai11_HinhChieu_T27-30.docx)) | – | [PNG](toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai11_HinhChieu_T27-30.png) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai11_HinhChieu_T27-30.png)) |
 | 64 | Chuyên đề – Bài 12. Bản vẽ kĩ thuật | [Word](toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.docx)) | – | [PNG](toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.png) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_CD3_Bai12_BanVeKiThuat_T31-33.png)) |
+| 65 | Bài tập cuối chuyên đề 3 | [Word](toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe3_T34.docx) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/KHBD/KHBD_TOAN11_BaiTapCuoiChuyenDe3_T34.docx)) | – | [PNG](toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuyenDe3_T34.png) ([Tải](https://raw.githubusercontent.com/Trangtu66/Hoc_lieu_2026-2027/main/toan/lop11/SoDoTuDuy/SoDoTuDuy_TOAN11_BaiTapCuoiChuyenDe3_T34.png)) |
 
 ### Toán 12 – 47 bài
 
